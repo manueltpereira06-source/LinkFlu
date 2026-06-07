@@ -1,0 +1,6 @@
+{
+  "name": "LinkInflu",
+  "description": "Plataforma de influencer marketing para Latinoamérica, conectando marcas con influencers reales con métricas verificadas y gestión centralizada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
